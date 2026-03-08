@@ -1,0 +1,35 @@
+{
+  "groups": [
+    "https://www.facebook.com/groups/305724686290054",
+    "https://www.facebook.com/groups/101875683484689",
+    "https://www.facebook.com/groups/tlvapartment/",
+    "https://www.facebook.com/groups/333022240594651/",
+    "https://www.facebook.com/groups/tlvrent/",
+    "https://www.facebook.com/groups/458499457501175/",
+    "https://www.facebook.com/groups/457465901082882/",
+    "https://www.facebook.com/groups/1749183625345821/",
+    "https://www.facebook.com/groups/295395253832427/",
+    "https://www.facebook.com/groups/2541381749432833",
+    "https://www.facebook.com/groups/10873961833/",
+    "https://www.facebook.com/groups/1123605805542436/"
+  ],
+
+  "keyword_groups": [
+    ["3 חד'", "3 חדרים", "3חד", "3חדרים", "שלושה חדרים","4 חד'", "4 חדרים", "4חד", "4חדרים", "ארבעה חדרים"],
+    ["חניה"],
+    ["כיכר המדינה","נחלת יצחק","ביצרון","ארלוזרוב","סבידור","רכבת","עליית הנוער","ברוריה","זימן","פאת השולחן","נהלל"]
+  ],
+
+  "require_all_groups": true,
+
+  "price_range": {
+    "min": 4000,
+    "max": 7500
+  },
+
+  "max_age_hours": 48,
+
+  "scroll_passes": 10,
+
+  "output_file": "listings.txt"
+}
